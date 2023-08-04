@@ -4,4 +4,5 @@
 ## CASE DIAGRAM 
 ![image](https://github.com/jeffmalubi/Jeffcodes/assets/125882938/957b6afd-6940-4dcb-8cab-0990fef465a1)
 ## BEHAVIORAL MODEL 
-![Research-framework-for-online-impulse-buying](https://github.com/jeffmalubi/Jeffcodes/assets/125882938/faf917b1-908f-407a-b95a-345b7a7b9c31)
+![IMAGE](https://github.com/jeffmalubi/Jeffcodes/assets/125882938/3d3bd815-5e5e-4750-9888-d8b6cfbf95e1)
+
