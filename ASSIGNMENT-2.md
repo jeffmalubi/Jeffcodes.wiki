@@ -8,7 +8,7 @@
 ## DATA DRIVEN MODEL 
 ![PICTUR](https://github.com/jeffmalubi/Jeffcodes/assets/125882938/99c8d1e0-9ef2-4340-b1ea-7a400d320b47)
 ## FLOW CHART 
-![The-Flowchart-of-Shopping-Process](https://github.com/jeffmalubi/Jeffcodes/assets/125882938/ba7a381b-6666-4a27-85e7-289e3a61390f)
+![mjs design drawio - draw io - Google Chrome 8_11_2023 9_10_19 AM (2)](https://github.com/jeffmalubi/Jeffcodes/assets/125882938/2c2115df-adad-419d-a44c-992312df72c8)
 ## SEQUENCE DIAGRAM 
 ![Sequenc](https://github.com/jeffmalubi/Jeffcodes/assets/125882938/d86e1be2-bbf9-4e3f-bbab-d295d301044a)
 
