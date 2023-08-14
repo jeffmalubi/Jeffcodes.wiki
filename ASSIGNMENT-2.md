@@ -1,6 +1,6 @@
 # ARCHITECTURAL DIAGRAM 
 ## CLASS DIAGRAM 
-![image](https://github.com/jeffmalubi/Jeffcodes/assets/125882938/f389c477-a623-4323-98cf-498787a67b65
+![MJ CLASS DIAGRAM drawio - draw io - Google Chrome 8_14_2023 3_38_28 PM (2)](https://github.com/jeffmalubi/Jeffcodes/assets/125882938/fbc7df0b-301e-49de-999f-264f2cce0a77)
 ## CASE DIAGRAM 
 ![image](https://github.com/jeffmalubi/Jeffcodes/assets/125882938/957b6afd-6940-4dcb-8cab-0990fef465a1)
 ## BEHAVIORAL MODEL 
